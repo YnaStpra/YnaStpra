@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="https://ghstats.dev/api/card?username=YnaStpra&theme=ayu" alt="GitHub Stats Card" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YnaStpra&theme=ayu-mirage" alt="GitHub Streak" />
 
 </div>
