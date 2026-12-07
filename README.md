@@ -1,10 +1,4 @@
 <div align="center">
-
-  <!-- 1. Trophies Monokrom -->
-  <img src="https://github-profile-trophy.vercel.app/?username=YnaStpra&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
-
-  <br/><br/>
-
   <!-- 2. Ringkasan Statistik Utama (Alternatif Stabil) & Streak Kontribusi Monokrom -->
   <table>
     <tr>
@@ -37,8 +31,5 @@
   </table>
 
   <br/>
-
-  <!-- 5. Grafik Aktivitas Kontribusi Monokrom (Parameter Kustom Hitam-Putih) -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YnaStpra&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=8b949e&hide_border=true" alt="Contribution Graph" />
 
 </div>
