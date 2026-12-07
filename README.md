@@ -19,7 +19,7 @@
 
   <br/>
 
-  <!-- 3. Detail Ringkasan Profil (Total Repo, Bintang, Commit, PR, Issue) -->
+  <!-- 3. Detail Ringkasan Profil -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YnaStpra&theme=tokyonight" alt="Profile Details" />
 
   <br/><br/>
@@ -38,13 +38,7 @@
 
   <br/>
 
-  <!-- 5. Grafik Aktivitas Kontribusi 31 Hari Terakhir -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YnaStpra&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-
-  <br/><br/>
-
-  <!-- 6. Peta Kontribusi Isometrik 3D (Memerlukan GitHub Action) -->
-  <!-- Hapus baris <img> di bawah ini jika belum mengaktifkan GitHub Action isometric-contributions -->
-  <img src="https://raw.githubusercontent.com/YnaStpra/YnaStpra/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
+  <!-- 5. Grafik Aktivitas Kontribusi (Server Mirror Lebih Stabil) -->
+  <img src="https://github-readme-activity-graph-git-main-ashutosh00710.vercel.app/graph?username=YnaStpra&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 
 </div>
